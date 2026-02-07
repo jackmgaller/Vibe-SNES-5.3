@@ -1,0 +1,13 @@
+debug_frames/
+roms/
+*.sfc
+*.smc
+*.fig
+*.zip
+*.7z
+*.rar
+*.ips
+*.bps
+*.ups
+*.xdelta
+*.sav

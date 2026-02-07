@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "description": "Render snapshots at 1s and 10s (60fps stepping)"
+  },
+  "baselines": {
+    "roms/Super Mario World.smc": {
+      "sec1": {
+        "hash": "8ddeda30dbf7fe4d41c283c70d7edb07c6108b2b624a3d9e0edd7799c66aa502",
+        "nonBlackPixels": 301,
+        "avgRgb": {
+          "r": 1.339,
+          "g": 1.339,
+          "b": 1.339
+        }
+      },
+      "sec10": {
+        "hash": "871f9fc42ce0cc6e63e271829eb00fb48f0c69c325482d7198d5268cfb5cc4bf",
+        "nonBlackPixels": 53397,
+        "avgRgb": {
+          "r": 165.696,
+          "g": 184.079,
+          "b": 143.454
+        }
+      }
+    },
+    "roms/Super Mario Kart.sfc": {
+      "sec1": {
+        "hash": "95123afb8a9d0b1d492f6c4bc954edd727e916bda7a484c54ee2cc2aa0c07315",
+        "nonBlackPixels": 418,
+        "avgRgb": {
+          "r": 1.56,
+          "g": 1.56,
+          "b": 1.56
+        }
+      },
+      "sec10": {
+        "hash": "0824741d2283273326bfd25d158663868243aa8fc678e34f26b952a81fcd219a",
+        "nonBlackPixels": 56637,
+        "avgRgb": {
+          "r": 174.418,
+          "g": 194.085,
+          "b": 128.81
+        }
+      }
+    }
+  }
+}

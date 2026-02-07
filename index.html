@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SNES Emulator (JS + Canvas)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="controls">
+      <h1>SNES Emulator</h1>
+      <label class="input-row">
+        <span>Load ROM:</span>
+        <input id="romFile" type="file" accept=".sfc,.smc,.fig,.bin" />
+      </label>
+      <div class="input-row">
+        <span>Test ROM:</span>
+        <select id="romSelect">
+          <option value="">Select bundled ROM...</option>
+          <option value="roms/Kirby Super Star (USA).sfc">Kirby Super Star (USA).sfc</option>
+          <option value="roms/Super Mario World.smc">Super Mario World.smc</option>
+          <option value="roms/Super Mario Kart.sfc">Super Mario Kart.sfc</option>
+        </select>
+        <button id="loadSelected" type="button">Load</button>
+      </div>
+      <div class="button-row">
+        <button id="runBtn" type="button">Run</button>
+        <button id="pauseBtn" type="button">Pause</button>
+        <button id="stepBtn" type="button">Step Frame</button>
+        <button id="resetBtn" type="button">Reset</button>
+      </div>
+      <pre id="status"></pre>
+      <p class="hint">Keyboard: Arrow keys, Z (B), X (A), A (Y), S (X), Enter (Start), Shift (Select), Q (L), W (R).</p>
+    </section>
+    <section class="screen-wrap">
+      <canvas id="screen" width="256" height="224"></canvas>
+    </section>
+  </main>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+:root {
+  --bg: #10131a;
+  --panel: #1a1f2b;
+  --text: #ebeff8;
+  --muted: #9cadcc;
+  --accent: #44d18f;
+  --border: #2d3750;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", "Tahoma", sans-serif;
+  background: radial-gradient(circle at 20% 0%, #1a2540 0%, var(--bg) 55%);
+  color: var(--text);
+}
+
+.app {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(280px, 420px) 1fr;
+  min-height: 100vh;
+  padding: 16px;
+}
+
+.controls {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 1.2rem;
+}
+
+.input-row,
+.button-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.input-row span {
+  min-width: 84px;
+  color: var(--muted);
+}
+
+button,
+select,
+input[type="file"] {
+  background: #0f1522;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:hover {
+  border-color: var(--accent);
+}
+
+#status {
+  margin: 10px 0 0;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: #0f1522;
+  min-height: 170px;
+  color: #c7d4ee;
+  overflow: auto;
+}
+
+.hint {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.screen-wrap {
+  display: grid;
+  place-items: center;
+}
+
+#screen {
+  width: min(100%, 1024px);
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  background: black;
+}
+
+@media (max-width: 960px) {
+  .app {
+    grid-template-columns: 1fr;
+  }
+}
